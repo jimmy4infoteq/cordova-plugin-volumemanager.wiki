@@ -1,7 +1,7 @@
 # cordova-plugin-volume-manager
 
 * This plugin is to manage volume on Cordova Apps on both Android and iOS
-* Volume is treated as a value between 0.0 to 1.0
+* Volume is treated as a value between 0.0 and 1.0
 
 ## How to add it to the Cordova project
 
